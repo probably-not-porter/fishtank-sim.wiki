@@ -1,4 +1,5 @@
 # fishtank sim
+### Unity version: 2020.3.26f1
 
 ## Resources
 - http://www.theaquariumwiki.com/wiki/Main_Page
