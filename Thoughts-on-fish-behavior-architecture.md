@@ -14,7 +14,7 @@ Fish base class will define protected methods that every fish subclass would hav
 ### Things to keep in mind
 - Inheritance in general is highly coupled and can become brittle if it spiderwebs out ([brittle base class problem](https://en.wikipedia.org/wiki/Fragile_base_class/))
 - As each subclass depends on using methods from the base class, the base class can become monolithic and unmaintainable as it accretes more and more code.
-- The base class will become coupled to every system ANY base class needs to communicate with.
+- The base class will become coupled to every system ANY subclass needs to communicate with.
 
 If this pattern is turning the base class into a giant bowl of code stew, consider pulling some of the provided operations out into separate classes that the base class can dole out responsibility to. The [component pattern](https://gameprogrammingpatterns.com/component.html) can help here.
 
