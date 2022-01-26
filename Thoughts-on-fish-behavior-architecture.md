@@ -5,13 +5,13 @@ A base class defines an abstract sandbox method and several provided operations.
 
 Fish base class will define protected methods that every fish subclass would have access to and use. It would also define two abstract sandbox methods called UpdateFish and AffectEnvironment, which each fish subclass would implement based on its individual variables.
 
-# Why it's useful
+### Why it's useful
 - Reduces code duplication by sharing code among similar subclasses
 - Minimizes coupling between subclasses and the rest of the game. Coupling is constrained to the base class.
 - Results in shallow but wide inheritance trees.
 - Most behavior code will be neatly contained within the respective subclass.
 
-# Things to keep in mind
+### Things to keep in mind
 - Inheritance in general is highly coupled and can become brittle if it spiderwebs out ([brittle base class problem](https://en.wikipedia.org/wiki/Fragile_base_class/))
 - As each subclass depends on using methods from the base class, the base class can become monolithic and unmaintainable as it accretes more and more code.
 - The base class will become coupled to every system ANY base class needs to communicate with.
