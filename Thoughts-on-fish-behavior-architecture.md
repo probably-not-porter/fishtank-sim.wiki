@@ -1,4 +1,4 @@
-# Methods of handling fish behavior
+# Methods of organizing different fish behavior
 
 ## **Subclass sandbox pattern:** _Define behavior in a subclass using a set of operations provided by its base class_.
 A **base class** defines an abstract **sandbox method** and several **provided operations**. Marking them protected makes it clear that they are for use by derived classes. Each derived **sandboxed subclass** implements the sandbox method using the provided operations.
