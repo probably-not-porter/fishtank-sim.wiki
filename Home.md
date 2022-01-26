@@ -19,6 +19,18 @@ Three fish sizes `small`, `medium`, and `large`.
 
 Three stages `baby`, `juvenile`, `adult`.
 
+- small / baby : 32x32 sprite
+- small / juvenile : 48x48 sprite
+- small / adult : 64x64 sprite
+
+- medium / baby : 64x64 sprite
+- medium / juvenile : 80x80 sprite
+- medium / adult : 96x96 sprite
+
+- large / baby : 96x96 sprite
+- large / juvenile : 128x128 sprite
+- large / adult : 160x160 sprite
+
 ## Animation plans
 One script for each type of movement that can be easily reused with a few ambiguous variables like speed.
 - Schooling fish (swim with others of same size class)
