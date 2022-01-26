@@ -17,3 +17,7 @@ Fish base class will define protected methods that every fish subclass would hav
 - The base class will become coupled to every system ANY base class needs to communicate with.
 
 If this pattern is turning the base class into a giant bowl of code stew, consider pulling some of the provided operations out into separate classes that the base class can dole out responsibility to. The [component pattern](https://gameprogrammingpatterns.com/component.html) can help here.
+
+---
+
+other ideas/methods?
