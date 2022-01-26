@@ -13,6 +13,12 @@
 - Should fish be able to reproduce?
 - System for plants growing dynamically? (simple random patterns?)
 
+## Sprite Plans
+
+Three fish sizes `small`, `medium`, and `large`.
+
+Three stages `baby`, `juvenile`, `adult`.
+
 ## Animation plans
 One script for each type of movement that can be easily reused with a few ambiguous variables like speed.
 - Schooling fish (swim with others of same size class)
