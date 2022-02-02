@@ -3,3 +3,9 @@
 ## Chemical Information
 - [Nitrates](https://www.thesprucepets.com/nitrates-in-the-aquarium-1381883#:~:text=In%20freshwater%20aquariums%2C%20nitrates%20should,even%20lower%2C%20below%2010%20ppm./)
 - [pH, Hardness](https://www.aquariumcoop.com/blogs/aquarium/ph-gh-kh#:~:text=Typically%2C%20freshwater%20aquariums%20should%20be,or%200%2D50%20ppm)
+
+## Plant Information
+- [Brazilian Micro Sword](https://aquariumbreeder.com/brazilian-micro-sword-care-guide-planting-growing-and-propagation/)
+
+## Fish Information
+- [Neon Tetra](http://www.theaquariumwiki.com/wiki/Paracheirodon_axelrodi#Tank_compatibility/)
