@@ -1,0 +1,4 @@
+via Sven:
+`[H2O] -> [H+] + [OH-]`
+Things in water: HCO+ , H2CO3-, H2O, H3O+, H+, OH-, H+, H2CO2
+There is way more H2O than any of the others. H+ buffers against pH because it can bond and release.
