@@ -1,12 +1,6 @@
 # fishtank sim
 ### Unity version: 2020.3.26f1
 
-## Resources
-- http://www.theaquariumwiki.com/wiki/Main_Page
-- Boids https://www.youtube.com/watch?v=bqtqltqcQhw
-- https://aqualabaquaria.com/pages/glossary-of-aquarium-terminology
-
-
 ## General Plans
 - Should fish have happiness?
 - Come up with a SOLID system for units of measurement.
