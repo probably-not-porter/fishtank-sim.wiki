@@ -11,3 +11,5 @@ There is way more H2O than any of the others. H+ buffers against pH because it c
 m = mass
 
 F = food required per day
+
+[Nitrogen Cycle](https://www.aquaticexperts.com/blogs/blog/nitrogen-cycle-freshwater)
